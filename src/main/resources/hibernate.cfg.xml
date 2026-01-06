@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hibernate-configuration>
+    <session-factory>
+
+        <!-- Database Connection -->
+        <property name="hibernate.connection.driver_class">
+            com.mysql.cj.jdbc.Driver
+        </property>
+
+        <property name="hibernate.connection.url">
+            jdbc:mysql://localhost:3306/procurepulse
+        </property>
+
+        <property name="hibernate.connection.username">
+            root
+        </property>
+
+        <property name="hibernate.connection.password">
+            Manichandu@30
+        </property>
+
+        <!-- Hibernate Settings -->
+        <property name="hibernate.dialect">
+            org.hibernate.dialect.MySQL8Dialect
+        </property>
+
+        <property name="hibernate.show_sql">
+            true
+        </property>
+
+        <property name="hibernate.format_sql">
+            true
+        </property>
+
+        <!-- DB already exists -->
+        <property name="hibernate.hbm2ddl.auto">
+            validate
+        </property>
+
+        <!-- ENTITY CLASS MAPPINGS (MATCH YOUR PROJECT TREE) -->
+        <mapping class="com.procurepulse.entity.Department"/>
+        <mapping class="com.procurepulse.entity.Employee"/>
+        <mapping class="com.procurepulse.entity.Vendor"/>
+        <mapping class="com.procurepulse.entity.Invoice"/>
+        <mapping class="com.procurepulse.entity.InvoiceLine"/>
+        <mapping class="com.procurepulse.entity.Payment"/>
+        <mapping class="com.procurepulse.entity.AuditLog"/>
+
+    </session-factory>
+</hibernate-configuration>
